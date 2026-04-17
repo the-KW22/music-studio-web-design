@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(echo \"Exit: $?\")",
+      "Bash(npm run *)",
+      "Bash(where ffmpeg *)",
+      "Read(//usr/**)",
+      "Read(//usr/local/**)"
+    ]
+  }
+}
